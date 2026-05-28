@@ -1,0 +1,156 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Teste - José",
+    "description": "Teste - José",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "/teste-jose-06-05-2026",
+      "description": "Base API URL"
+    }
+  ],
+  "paths": {
+    "/pet/{petId}": {
+      "get": {
+        "tags": [
+          "CRUD"
+        ],
+        "summary": "Minha rota para Rota 1",
+        "description": "Minha rota para Rota 1",
+        "parameters": [
+          {
+            "name": "petId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "exampleSetFlag": false
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body",
+          "content": {
+            "application/JSON": {
+              "schema": {
+                "type": "object",
+                "exampleSetFlag": false
+              },
+              "example": "",
+              "exampleSetFlag": true
+            }
+          },
+          "required": true
+        }
+      },
+      "delete": {
+        "tags": [
+          "CRUD"
+        ],
+        "summary": "Minha rota para Delete",
+        "description": "Minha rota para Delete",
+        "parameters": [
+          {
+            "name": "petId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "exampleSetFlag": false
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body",
+          "content": {
+            "application/JSON": {
+              "schema": {
+                "type": "object",
+                "exampleSetFlag": false
+              },
+              "example": "",
+              "exampleSetFlag": true
+            }
+          },
+          "required": true
+        }
+      }
+    },
+    "/pet": {
+      "put": {
+        "tags": [
+          "CRUD"
+        ],
+        "summary": "Minha rota para Put",
+        "description": "Minha rota para Put",
+        "parameters": [],
+        "requestBody": {
+          "description": "Request body",
+          "content": {
+            "application/JSON": {
+              "schema": {
+                "type": "object",
+                "exampleSetFlag": false
+              },
+              "example": "",
+              "exampleSetFlag": true
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "HTTP 200",
+            "content": {
+              "application/JSON": {
+                "schema": {
+                  "type": "object",
+                  "exampleSetFlag": false
+                },
+                "exampleSetFlag": false
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "CRUD"
+        ],
+        "summary": "Minha rota para Rota 2",
+        "description": "Minha rota para Rota 2",
+        "parameters": [],
+        "requestBody": {
+          "description": "Request body",
+          "content": {
+            "application/JSON": {
+              "schema": {
+                "type": "object",
+                "exampleSetFlag": false
+              },
+              "example": "{\n  \"id\": 101,\n  \"category\": {\n    \"id\": 0,\n    \"name\": \"string\"\n  },\n  \"name\": \"doggie\",\n  \"photoUrls\": [\n    \"https://www.google.com/imgres?q=dog%20photo&imgurl=https%3A%2F%2Fimages.pexels.com%2Fphotos%2F30074262%2Fpexels-photo-30074262%2Ffree-photo-of-solitary-white-dog-by-misty-lake-edge.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26dpr%3D1%26w%3D500&imgrefurl=https%3A%2F%2Fwww.pexels.com%2Fsearch%2Fdog%2520images%2F&docid=NaDxkUsFa1PlZM&tbnid=SQf0umKxaVe3WM&vet=12ahUKEwi17PrDor6UAxVPKLkGHZVRBIEQnPAOegQIJhAB..i&w=500&h=750&hcb=2&ved=2ahUKEwi17PrDor6UAxVPKLkGHZVRBIEQnPAOegQIJhAB\"\n  ],\n  \"tags\": [\n    {\n      \"id\": 0,\n      \"name\": \"string\"\n    }\n  ],\n  \"status\": \"available\"\n}",
+              "exampleSetFlag": true
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "HTTP 200",
+            "content": {
+              "application/JSON": {
+                "schema": {
+                  "type": "object",
+                  "exampleSetFlag": false
+                },
+                "exampleSetFlag": false
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
